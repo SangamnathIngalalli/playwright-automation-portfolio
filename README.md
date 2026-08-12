@@ -4,26 +4,7 @@
 
 A professional portfolio showcasing hands-on experience in **test automation, framework engineering, API automation, database validation, reporting, and CI/CD** using Playwright and TypeScript.
 
-The projects focus on **automation engineering and framework design** across the UI, API, and database layers, with emphasis on maintainability, reusability, clean architecture, reporting, and CI/CD.
-
----
-
-# 👨‍💻 About
-
-This portfolio demonstrates the design and implementation of **scalable and maintainable automation frameworks** using modern software engineering practices.
-
-The projects cover multiple layers of application testing:
-
-- 🎭 UI Automation
-- 🔌 REST API Automation
-- 🗄️ Database Automation
-- 🧩 Framework Architecture
-- 🧪 Test Data Management
-- 📊 Reporting & Logging
-- 🌐 Cross-Browser Testing
-- 🔄 CI/CD Automation
-
-The primary focus is **automation engineering rather than simple test scripting**, with emphasis on reusable architecture, maintainability, scalability, and clean code.
+The projects focus on **automation engineering and framework design** across UI, API, and database layers, with emphasis on maintainability, reusability, clean architecture, scalability, reporting, and CI/CD.
 
 ---
 
@@ -31,13 +12,102 @@ The primary focus is **automation engineering rather than simple test scripting*
 
 | Project | Focus | Technologies |
 |---|---|---|
+| 🥇 [**Playwright Test Automation**](https://github.com/SangamnathIngalalli/playwright-test-automation) | Modern UI automation framework and Playwright engineering | Playwright, TypeScript, POM, Components, Fixtures, Builders, Smart Locators, CI |
 | 🏢 [**Enterprise Playwright Automation Framework**](https://github.com/SangamnathIngalalli/playwright-enterprise-automation-framework) | Enterprise UI automation framework and architecture | Playwright, TypeScript, POM, Fixtures, Winston, Allure, GitHub Actions |
-| 🔌 [**Playwright ReqRes API Automation**](https://github.com/SangamnathIngalalli/playwright-reqres-api-tests) | REST API automation and feature-based framework design | Playwright, TypeScript, REST API, ReqRes, Fixtures, Builders, Allure |
+| 🔌 [**Playwright ReqRes API Automation**](https://github.com/SangamnathIngalalli/playwright-reqres-api-tests) | REST API automation and feature-based framework design | Playwright, TypeScript, REST API, Fixtures, Builders, Allure |
 | 🗄️ [**Playwright TypeScript MySQL Automation**](https://github.com/SangamnathIngalalli/playwright-typescript-mysql-automation) | Database automation and SQL validation | Playwright, TypeScript, MySQL, SQL, mysql2 |
 
 ---
 
-# 🏢 1. Enterprise Playwright Automation Framework
+# 🥇 1. Playwright Test Automation
+
+### 🔗 Repository
+
+[**playwright-test-automation**](https://github.com/SangamnathIngalalli/playwright-test-automation)
+
+### 📌 Overview
+
+A modern, TypeScript-based **Playwright UI test automation framework** designed for readability, scalability, maintainability, and CI execution.
+
+The framework demonstrates practical automation engineering patterns including:
+
+- Page Object Model
+- Component Object Model
+- Custom Playwright Fixtures
+- Dependency Injection
+- Environment-driven configuration
+- Test Data Management
+- Data Builders
+- Self-healing / fallback locator strategy
+- Reusable utilities
+- Parallel execution
+- HTML reporting
+- Trace, video, and screenshot support
+- CI/CD integration
+
+### 🛠️ Key Features
+
+- 🎭 Playwright + TypeScript
+- 🏗️ Clean Page Object Model
+- 🧩 Component Object Model
+- 🔧 Custom Playwright Fixtures
+- 💉 Dependency Injection through Fixtures
+- 🌍 Environment-based configuration
+- 🧪 Data-driven testing
+- 🏭 Test Data Builder Pattern
+- 🧠 Smart / fallback locator strategy
+- ⏱️ Reusable wait utilities
+- 🔄 Parallel test execution
+- 📊 Playwright HTML Reports
+- 🔍 Trace support
+- 📸 Screenshots and videos
+- 🔄 CI/CD-ready architecture
+
+### 🏗️ Architecture
+
+```text
+                         Playwright Test Automation
+                                      │
+                     ┌────────────────┼────────────────┐
+                     │                │                │
+                     ▼                ▼                ▼
+                  Tests          Custom Fixtures    Test Data
+                     │                │                │
+                     │                ▼                ▼
+                     │          Dependency         JSON / Builders
+                     │           Injection
+                     │                │
+                     ▼                ▼
+                Page Objects ── Components
+                     │
+                     ▼
+              Base Page Object
+                     │
+                     ▼
+               Utility Layer
+          ┌──────────┼──────────┐
+          ▼          ▼          ▼
+     SmartLocator  WaitUtils   Config
+                     │
+                     ▼
+               Playwright Engine
+                     │
+                     ▼
+              Reports / Traces
+                     │
+                     ▼
+                  CI/CD
+```
+
+### 🎯 Engineering Value
+
+This project demonstrates the ability to build a **maintainable Playwright automation framework** rather than simply creating isolated test scripts.
+
+It focuses on reusable architecture, clean test design, centralized configuration, typed test data, fixtures, and practical automation engineering patterns.
+
+---
+
+# 🏢 2. Enterprise Playwright Automation Framework
 
 ### 🔗 Repository
 
@@ -45,18 +115,22 @@ The primary focus is **automation engineering rather than simple test scripting*
 
 ### 📌 Overview
 
-A scalable, production-ready **Enterprise Playwright Automation Framework** built with Playwright and TypeScript.
+A scalable, production-oriented **Enterprise Playwright Automation Framework** built using Playwright and TypeScript.
 
-The framework follows modern automation engineering principles including:
+The framework demonstrates:
 
 - Clean Architecture
 - Separation of Concerns
-- Reusability
-- Maintainability
-- Scalability
+- Enterprise Page Object Model
+- Page Manager Pattern
+- Custom Fixtures
+- Hooks
+- Reusable Utilities
 - Centralized Configuration
 - Professional Logging
 - Enterprise Reporting
+- Cross-Browser Execution
+- Parallel Execution
 - CI/CD Integration
 
 ### 🛠️ Key Features
@@ -65,7 +139,6 @@ The framework follows modern automation engineering principles including:
 - Page Manager Design Pattern
 - Custom Playwright Fixtures
 - Test Hooks
-- Reusable Utility Classes
 - Smoke Test Suite
 - Sanity Test Suite
 - Regression Test Suite
@@ -97,9 +170,9 @@ Page Objects
      ▼
 Reusable Utilities
      │
- ┌───┼──────────────┐
- ▼   ▼              ▼
-Logger Config     Test Data
+     ├── Logger
+     ├── Config
+     └── Test Data
      │
      ▼
 Playwright Engine
@@ -114,7 +187,7 @@ Demonstrates the ability to design a **team-friendly, scalable automation framew
 
 ---
 
-# 🔌 2. Playwright ReqRes API Automation
+# 🔌 3. Playwright ReqRes API Automation
 
 ### 🔗 Repository
 
@@ -122,9 +195,9 @@ Demonstrates the ability to design a **team-friendly, scalable automation framew
 
 ### 📌 Overview
 
-An enterprise-style **Playwright + TypeScript API automation framework** using a **feature-based vertical-slice architecture**.
+An enterprise-style **Playwright + TypeScript API automation framework** using a feature-based vertical-slice architecture.
 
-The framework validates the ReqRes REST API with:
+The framework validates REST API functionality including:
 
 - User CRUD operations
 - Authentication
@@ -166,9 +239,9 @@ Feature
           ▼
      Shared Layer
           │
-     ┌────┼─────────┐
-     ▼    ▼         ▼
-   Auth  Base      Utils
+     ┌────┼─────┐
+     ▼    ▼     ▼
+   Auth  Base  Utils
         Client
           │
           ▼
@@ -177,11 +250,11 @@ Feature
 
 ### 🎯 Engineering Value
 
-Demonstrates API automation using **clean separation between test cases, API clients, test data, fixtures, and shared infrastructure**.
+Demonstrates API automation with clean separation between **test cases, API clients, test data, fixtures, builders, and shared infrastructure**.
 
 ---
 
-# 🗄️ 3. Playwright TypeScript MySQL Automation
+# 🗄️ 4. Playwright TypeScript MySQL Automation
 
 ### 🔗 Repository
 
@@ -226,12 +299,12 @@ Database Client
       │
  ┌────┼─────────────┐
  ▼    ▼             ▼
-CRUD  SQL Queries  Transactions
+CRUD SQL Queries Transactions
  │    │             │
  └────┴─────────────┘
           │
           ▼
-   Data Validation
+    Data Validation
 ```
 
 ### 🎯 Engineering Value
@@ -247,8 +320,10 @@ Demonstrates the ability to validate both **application behavior and backend dat
 - Playwright
 - TypeScript
 - Page Object Model
+- Component Object Model
 - Page Manager Pattern
 - Custom Fixtures
+- Dependency Injection
 - Hooks
 - Cross-Browser Testing
 - Parallel Execution
@@ -256,6 +331,7 @@ Demonstrates the ability to validate both **application behavior and backend dat
 - Sanity Testing
 - Regression Testing
 - Multi-Environment Testing
+- Smart / Fallback Locators
 
 ## 🔌 API Automation
 
@@ -293,6 +369,8 @@ Demonstrates the ability to validate both **application behavior and backend dat
 - Clean Architecture
 - Separation of Concerns
 - Dependency Injection
+- Page Object Model
+- Component Object Model
 - Builder Pattern
 - Factory Pattern
 - Repository Pattern
@@ -315,6 +393,9 @@ Demonstrates the ability to validate both **application behavior and backend dat
 - Playwright HTML Reports
 - JSON Reports
 - JUnit XML Reports
+- Trace Viewer
+- Screenshots
+- Video Recording
 
 ---
 
@@ -324,24 +405,24 @@ The portfolio demonstrates automation across the complete application stack:
 
 ```text
                     Automation Engineering
-                            │
-          ┌─────────────────┼─────────────────┐
-          │                 │                 │
-          ▼                 ▼                 ▼
-     UI Automation      API Automation   Database Automation
-          │                 │                 │
-          ▼                 ▼                 ▼
-     Playwright           REST API            MySQL
-          │                 │                 │
-          └─────────────────┼─────────────────┘
-                            ▼
-                    Automated Validation
-                            │
-                            ▼
-                         CI/CD
-                            │
-                            ▼
-                    Reports & Feedback
+                              │
+             ┌────────────────┼────────────────┐
+             │                │                │
+             ▼                ▼                ▼
+       UI Automation     API Automation   Database Automation
+             │                │                │
+             ▼                ▼                ▼
+        Playwright          REST API            MySQL
+             │                │                │
+             └────────────────┼────────────────┘
+                              ▼
+                     Automated Validation
+                              │
+                              ▼
+                           CI/CD
+                              │
+                              ▼
+                       Reports & Feedback
 ```
 
 ---
@@ -349,7 +430,7 @@ The portfolio demonstrates automation across the complete application stack:
 # 🧪 Testing Capabilities
 
 | Testing Area | Coverage |
-|---|:---:|
+|---|---|
 | UI Automation | ✅ |
 | API Automation | ✅ |
 | Database Testing | ✅ |
@@ -371,7 +452,7 @@ The portfolio demonstrates automation across the complete application stack:
 # 📊 Reporting & Observability
 
 | Capability | Status |
-|---|:---:|
+|---|---|
 | Playwright HTML Report | ✅ |
 | Allure Report | ✅ |
 | JSON Report | ✅ |
@@ -379,6 +460,7 @@ The portfolio demonstrates automation across the complete application stack:
 | Winston Logging | ✅ |
 | Screenshots | ✅ |
 | Trace Support | ✅ |
+| Video Recording | ✅ |
 | CI/CD Execution | ✅ |
 
 ---
@@ -391,7 +473,7 @@ The automation frameworks are designed for continuous integration using **GitHub
 Git Push / Pull Request
           │
           ▼
-     GitHub Actions
+    GitHub Actions
           │
           ▼
  Install Dependencies
@@ -406,8 +488,32 @@ Install Playwright Browsers
  Generate Reports
           │
           ▼
- Publish Results
+   Publish Results
 ```
+
+---
+
+# 📚 Playwright Test Automation Learning Path
+
+The `playwright-test-automation` repository also documents the step-by-step implementation journey:
+
+| Task | Topic |
+|---|---|
+| Task005 | Playwright Base Framework and playwright.config.ts |
+| Task006 | Create Your First Page Object |
+| Task007 | Create Page Component Pattern |
+| Task008 | Understand and Create Playwright Fixtures |
+| Task009 | Multi-tab / Window Testing |
+| Task010 | Test Data Files |
+| Task011 | Faker.js Setup |
+| Task012 | Test Data Builders |
+| Task013 | Wait Utility Class |
+| Task014 | Basic Playwright Configuration |
+| Task015 | Test-Level Retries |
+| Task016 | Environment Configuration |
+| Task017 | Self-Healing Test Capabilities |
+
+[**View the complete learning task list →**](https://github.com/SangamnathIngalalli/playwright-test-automation/tree/main/docs/Task/Task%20List)
 
 ---
 
@@ -420,13 +526,25 @@ Playwright
 Page Object Model
     │
     ▼
-Fixtures & Reusable Components
+Reusable Components
+    │
+    ▼
+Fixtures & Dependency Injection
+    │
+    ▼
+Test Data Management
+    │
+    ▼
+Builder Pattern
+    │
+    ▼
+Environment Configuration
+    │
+    ▼
+Resilient Locator Strategy
     │
     ▼
 Framework Architecture
-    │
-    ▼
-Design Patterns
     │
     ▼
 Enterprise UI Automation
@@ -451,10 +569,15 @@ Scalable Automation Engineering
 
 # 🏆 Key Achievements
 
-- ✅ Built scalable Playwright automation frameworks using TypeScript
-- ✅ Designed enterprise-style UI automation architecture
-- ✅ Implemented Page Object Model and Page Manager patterns
-- ✅ Implemented custom Playwright Fixtures and Hooks
+- ✅ Built modern Playwright automation frameworks using TypeScript
+- ✅ Designed maintainable UI automation architecture
+- ✅ Implemented Page Object Model
+- ✅ Implemented Component Object Model
+- ✅ Implemented custom Playwright Fixtures
+- ✅ Applied dependency injection through fixtures
+- ✅ Implemented reusable test-data builders
+- ✅ Implemented environment-driven configuration
+- ✅ Implemented resilient locator strategies
 - ✅ Built reusable API client architecture
 - ✅ Implemented feature-based API automation
 - ✅ Implemented API CRUD and authentication validation
@@ -474,7 +597,7 @@ Scalable Automation Engineering
 | Automation | Playwright |
 | Language | TypeScript |
 | Runtime | Node.js |
-| UI | Playwright, POM, Page Manager, Fixtures |
+| UI | Playwright, POM, Components, Fixtures |
 | API | REST API, Playwright APIRequest, ReqRes |
 | Database | MySQL, SQL, mysql2 |
 | Architecture | Clean Architecture, Design Patterns, Feature-Based Architecture |
@@ -489,9 +612,9 @@ Scalable Automation Engineering
 
 # 📁 Additional Project
 
-### 🛒 Playwright NopCommerce Framework
+## 🛒 Playwright NopCommerce Framework
 
-The NopCommerce project is maintained as an additional supporting project demonstrating:
+An additional supporting project demonstrating:
 
 - Page Object Model
 - Fixtures
@@ -500,7 +623,7 @@ The NopCommerce project is maintained as an additional supporting project demons
 - Cross-Browser Testing
 - Reporting
 
-It is not included in the primary Featured Projects because the **Enterprise Playwright Framework already provides stronger evidence of enterprise UI automation architecture**.
+The project remains an additional supporting project because the **Playwright Test Automation** and **Enterprise Playwright Automation Framework** repositories provide stronger evidence of the overall UI automation engineering capabilities.
 
 ---
 
@@ -510,11 +633,15 @@ It is not included in the primary Featured Projects because the **Enterprise Pla
 
 [**github.com/SangamnathIngalalli**](https://github.com/SangamnathIngalalli)
 
-### Featured Repositories
+### ⭐ Featured Repositories
 
-- 🏢 [**Enterprise Playwright Automation Framework**](https://github.com/SangamnathIngalalli/playwright-enterprise-automation-framework)
-- 🔌 [**Playwright ReqRes API Automation**](https://github.com/SangamnathIngalalli/playwright-reqres-api-tests)
-- 🗄️ [**Playwright TypeScript MySQL Automation**](https://github.com/SangamnathIngalalli/playwright-typescript-mysql-automation)
+🥇 [**Playwright Test Automation**](https://github.com/SangamnathIngalalli/playwright-test-automation)
+
+🏢 [**Enterprise Playwright Automation Framework**](https://github.com/SangamnathIngalalli/playwright-enterprise-automation-framework)
+
+🔌 [**Playwright ReqRes API Automation**](https://github.com/SangamnathIngalalli/playwright-reqres-api-tests)
+
+🗄️ [**Playwright TypeScript MySQL Automation**](https://github.com/SangamnathIngalalli/playwright-typescript-mysql-automation)
 
 ---
 
@@ -524,14 +651,17 @@ Open to opportunities related to:
 
 - QA Automation
 - SDET
+- Senior QA Automation Engineering
 - Test Automation Engineering
 - Playwright Automation
+- UI Automation
 - API Automation
+- Database Automation
 - Framework Engineering
 - CI/CD Automation
 
 ---
 
-## ⭐ Thanks for visiting my automation engineering portfolio!
+# ⭐ Thanks for Visiting My Automation Engineering Portfolio!
 
-**Playwright · TypeScript · UI · API · Database · CI/CD**
+**Playwright · TypeScript · UI · API · Database · Framework Engineering · CI/CD**
